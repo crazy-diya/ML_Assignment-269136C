@@ -72,6 +72,7 @@
    "A4",
    "A5",
    "A6",
+   "A8",
    "Q2",
    "Q3",
    "Q5",
@@ -120,6 +121,7 @@
   "BYD": [
    "ATTO 2",
    "ATTO 3",
+   "Other model",
    "Seal",
    "Sealion 6"
   ],
@@ -197,6 +199,7 @@
    "Prelude",
    "S660",
    "Vezel",
+   "Vezel RS Premium",
    "ZRV Z"
   ],
   "Hyundai": [
@@ -226,7 +229,8 @@
   ],
   "Jaguar": [
    "F-Pace",
-   "X-Type"
+   "X-Type",
+   "XF"
   ],
   "Jeep": [
    "Cherokee",
@@ -242,6 +246,7 @@
   "Kia": [
    "Cerato",
    "Clarus",
+   "Optima",
    "Picanto",
    "Rio",
    "Seltos",
@@ -305,6 +310,7 @@
   ],
   "Mercedes Benz": [
    "A180",
+   "B250e",
    "C180",
    "C200",
    "C220",
@@ -318,6 +324,7 @@
    "E250",
    "E300",
    "E350",
+   "EQB",
    "EQE 300",
    "EQS 450",
    "G Wagon",
@@ -330,6 +337,7 @@
    "GLE 300D",
    "GLE 400",
    "ML320",
+   "ML350",
    "Other Model",
    "S300",
    "S320",
@@ -558,6 +566,7 @@
   ],
   "Volvo": [
    "S80",
+   "XC40",
    "XC90"
   ],
   "Zotye": [
@@ -607,6 +616,7 @@
   "Baddegama",
   "Badulla City",
   "Balangoda",
+  "Balapitiya",
   "Bandaragama",
   "Bandarawela",
   "Batapola",
@@ -677,6 +687,7 @@
   "Kekirawa",
   "Kelaniya",
   "Kesbewa",
+  "Kilinochchi City",
   "Kinniya",
   "Kiribathgoda",
   "Kirindiwela",
@@ -732,6 +743,7 @@
   "Polgahawela",
   "Polgasowita",
   "Polonnaruwa City",
+  "Poththapitiya",
   "Pugoda",
   "Pussellawa",
   "Puttalam City",
@@ -771,15 +783,15 @@
   "MAPE %": 12.643,
   "MAE (LKR)": 1998287.1
  },
- "version": "2026.11.02",
- "trained_at_utc": "2026-11-02T03:16:48+00:00",
- "git_sha": "e40f01a",
- "train_rows": 3236,
+ "version": "2026.12.14",
+ "trained_at_utc": "2026-12-14T18:33:25+00:00",
+ "git_sha": "4040c88",
+ "train_rows": 3386,
  "latest_eval": {
-  "RMSE (log)": 0.2539,
-  "R\u00b2": 0.9254,
-  "MAPE %": 14.049,
-  "MAE (LKR)": 2272930.7,
+  "RMSE (log)": 0.308,
+  "R\u00b2": 0.9931,
+  "MAPE %": 22.385,
+  "MAE (LKR)": 1545520.1,
   "n": 60,
   "on": "holdout of this retrain"
  },
