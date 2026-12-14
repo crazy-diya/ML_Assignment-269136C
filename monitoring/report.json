@@ -1,62 +1,58 @@
 {
- "time_utc": "2026-11-02T03:16:31+00:00",
- "model_version": "2026.10.24",
+ "time_utc": "2026-12-14T18:33:08+00:00",
+ "model_version": "2026.11.02",
  "fresh_rows": 150,
- "drifted_features": [
-  "price_lkr",
-  "mileage_km",
-  "condition"
- ],
+ "drifted_features": [],
  "performance": {
-  "fresh_mape_pct": 15.86,
+  "fresh_mape_pct": 20.62,
   "baseline_mape_pct": 12.643,
-  "ratio": 1.25,
-  "fresh_rmse_log": 0.2693,
-  "degraded": false
+  "ratio": 1.63,
+  "fresh_rmse_log": 0.2777,
+  "degraded": true
  },
- "median_price_shift_pct": 19.4,
+ "median_price_shift_pct": -3.9,
  "drift_detected": true,
  "features": [
   {
    "feature": "price_lkr",
    "type": "numeric",
-   "psi": 0.1343,
-   "ks_p": 0.00672,
-   "ref_median": 10675000.0,
-   "fresh_median": 12750000.0,
-   "drifted": true
+   "psi": 0.0795,
+   "ks_p": 0.20594,
+   "ref_median": 10690000.0,
+   "fresh_median": 10275000.0,
+   "drifted": false
   },
   {
    "feature": "model_year",
    "type": "numeric",
-   "psi": 0.0494,
-   "ks_p": 0.11252,
+   "psi": 0.0256,
+   "ks_p": 0.67137,
    "ref_median": 2024.0,
-   "fresh_median": 2024.0,
+   "fresh_median": 2023.0,
    "drifted": false
   },
   {
    "feature": "engine_cc",
    "type": "numeric",
-   "psi": 0.045,
-   "ks_p": 0.21269,
+   "psi": 0.1187,
+   "ks_p": 0.86359,
    "ref_median": 1200.0,
-   "fresh_median": 1220.0,
+   "fresh_median": 1000.0,
    "drifted": false
   },
   {
    "feature": "mileage_km",
    "type": "numeric",
-   "psi": 0.1712,
-   "ks_p": 0.0032,
-   "ref_median": 14450.0,
-   "fresh_median": 10000.0,
-   "drifted": true
+   "psi": 0.0315,
+   "ks_p": 0.33731,
+   "ref_median": 14000.0,
+   "fresh_median": 20250.0,
+   "drifted": false
   },
   {
    "feature": "brand",
    "type": "categorical",
-   "psi": 0.0697,
+   "psi": 0.1002,
    "ks_p": null,
    "ref_median": null,
    "fresh_median": null,
@@ -65,16 +61,16 @@
   {
    "feature": "condition",
    "type": "categorical",
-   "psi": 0.2367,
+   "psi": 0.0753,
    "ks_p": null,
    "ref_median": null,
    "fresh_median": null,
-   "drifted": true
+   "drifted": false
   },
   {
    "feature": "fuel_type",
    "type": "categorical",
-   "psi": 0.0015,
+   "psi": 0.0014,
    "ks_p": null,
    "ref_median": null,
    "fresh_median": null,
@@ -83,7 +79,7 @@
   {
    "feature": "body",
    "type": "categorical",
-   "psi": 0.1278,
+   "psi": 0.0517,
    "ks_p": null,
    "ref_median": null,
    "fresh_median": null,
@@ -92,7 +88,7 @@
   {
    "feature": "transmission",
    "type": "categorical",
-   "psi": 0.0038,
+   "psi": 0.0059,
    "ks_p": null,
    "ref_median": null,
    "fresh_median": null,
