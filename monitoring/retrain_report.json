@@ -1,22 +1,22 @@
 {
- "time_utc": "2026-11-02T03:16:48+00:00",
- "git_sha": "e40f01a",
- "train_rows": 3176,
+ "time_utc": "2026-12-21T10:09:28+00:00",
+ "git_sha": "4040c88",
+ "train_rows": 3326,
  "challenger": {
-  "rmse_log": 0.2539029089854278,
-  "r2": 0.925391310863539,
-  "mape_pct": 14.04861217613312,
-  "mae_lkr": 2272930.7330224733,
+  "rmse_log": 0.23184137247145206,
+  "r2": 0.790817822140854,
+  "mape_pct": 16.549136316807246,
+  "mae_lkr": 3175224.483175197,
   "n": 60
  },
  "champion": {
-  "rmse_log": 0.2709992997872775,
-  "r2": 0.9007322458283679,
-  "mape_pct": 13.840605006857995,
-  "mae_lkr": 2420484.4013834745,
+  "rmse_log": 0.2273490036532518,
+  "r2": 0.8354163105875514,
+  "mape_pct": 16.086135121756083,
+  "mae_lkr": 3052175.1166317784,
   "n": 60
  },
  "promoted": true,
- "reason": "challenger log-RMSE 0.2539 vs champion 0.2710: promoted",
- "version": "2026.11.02"
+ "reason": "challenger log-RMSE 0.2318 vs champion 0.2273: promoted",
+ "version": "2026.12.21"
 }
