@@ -108,6 +108,7 @@
    "740Le",
    "740e",
    "740i",
+   "ActiveHybrid 7",
    "Mini Cooper",
    "X1",
    "X2",
@@ -139,6 +140,7 @@
   ],
   "Chevrolet": [
    "Aveo",
+   "Camaro",
    "Cruze"
   ],
   "Chrysler": [
@@ -226,7 +228,8 @@
   ],
   "Jaguar": [
    "F-Pace",
-   "X-Type"
+   "X-Type",
+   "XF"
   ],
   "Jeep": [
    "Cherokee",
@@ -265,6 +268,7 @@
   "Lexus": [
    "HS250H",
    "LBX",
+   "LS500h",
    "LX600",
    "NX",
    "Other Model"
@@ -305,13 +309,16 @@
   ],
   "Mercedes Benz": [
    "A180",
+   "C160",
    "C180",
    "C200",
    "C220",
+   "C250",
    "C350",
    "CLA 180",
    "CLA 200",
    "CLK 200",
+   "CLS",
    "E180",
    "E200",
    "E240",
@@ -379,13 +386,16 @@
    "Cefiro",
    "Dayz",
    "FB13",
+   "GT-R",
    "Gravite",
    "Juke",
    "Magnite",
    "March",
    "Navara",
+   "Other Model",
    "Patrol",
    "Presea",
+   "Primera",
    "Qashqai",
    "ROOX HIGHWAY STAR X",
    "Roox",
@@ -554,7 +564,8 @@
    "Passat",
    "T-Cross",
    "Taigun",
-   "Tiguan"
+   "Tiguan",
+   "Virtus"
   ],
   "Volvo": [
    "S80",
@@ -598,7 +609,9 @@
   "Alawwa",
   "Alutgama",
   "Ambalangoda",
+  "Ambalantota",
   "Ampara City",
+  "Ampitiya",
   "Anamaduwa",
   "Angoda",
   "Anuradhapura City",
@@ -771,15 +784,15 @@
   "MAPE %": 12.643,
   "MAE (LKR)": 1998287.1
  },
- "version": "2026.11.02",
- "trained_at_utc": "2026-11-02T03:16:48+00:00",
- "git_sha": "e40f01a",
- "train_rows": 3236,
+ "version": "2026.12.21",
+ "trained_at_utc": "2026-12-21T10:09:28+00:00",
+ "git_sha": "4040c88",
+ "train_rows": 3386,
  "latest_eval": {
-  "RMSE (log)": 0.2539,
-  "R\u00b2": 0.9254,
-  "MAPE %": 14.049,
-  "MAE (LKR)": 2272930.7,
+  "RMSE (log)": 0.2318,
+  "R\u00b2": 0.7908,
+  "MAPE %": 16.549,
+  "MAE (LKR)": 3175224.5,
   "n": 60,
   "on": "holdout of this retrain"
  },
