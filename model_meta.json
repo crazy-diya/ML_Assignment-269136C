@@ -174,6 +174,7 @@
    "Mustang",
    "Ranger",
    "Raptor Ranger",
+   "Territory",
    "Wildtrak"
   ],
   "Geely": [
@@ -240,6 +241,7 @@
    "X3 Pro EV"
   ],
   "Kia": [
+   "Carens",
    "Cerato",
    "Clarus",
    "Picanto",
@@ -253,6 +255,7 @@
   ],
   "Land Rover": [
    "Defender",
+   "Defender 110",
    "Discovery",
    "Discovery Sport",
    "Freelander",
@@ -465,6 +468,7 @@
    "Grand Vitara",
    "Hustler",
    "Ignis",
+   "Jimny",
    "Liana",
    "Maruti",
    "S-Cross",
@@ -552,6 +556,7 @@
    "Golf",
    "ID 5 | Pro",
    "Passat",
+   "Polo",
    "T-Cross",
    "Taigun",
    "Tiguan"
@@ -621,6 +626,7 @@
   "Chilaw",
   "Colombo 1",
   "Colombo 10",
+  "Colombo 12",
   "Colombo 13",
   "Colombo 14",
   "Colombo 15",
@@ -771,15 +777,15 @@
   "MAPE %": 12.643,
   "MAE (LKR)": 1998287.1
  },
- "version": "2026.11.02",
- "trained_at_utc": "2026-11-02T03:16:48+00:00",
- "git_sha": "e40f01a",
- "train_rows": 3236,
+ "version": "2026.12.28",
+ "trained_at_utc": "2026-12-28T10:56:31+00:00",
+ "git_sha": "4040c88",
+ "train_rows": 3386,
  "latest_eval": {
-  "RMSE (log)": 0.2539,
-  "R\u00b2": 0.9254,
-  "MAPE %": 14.049,
-  "MAE (LKR)": 2272930.7,
+  "RMSE (log)": 0.2343,
+  "R\u00b2": 0.8156,
+  "MAPE %": 15.194,
+  "MAE (LKR)": 3692147.9,
   "n": 60,
   "on": "holdout of this retrain"
  },
